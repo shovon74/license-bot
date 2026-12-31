@@ -1,0 +1,11 @@
+name = "license-bot"
+main = "src/index.js"
+compatibility_date = "2026-06-01"
+
+[observability]
+enabled = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "license-bot"
+database_id = "09d666f2-173a-4adb-8bd8-8c4617e50356"
